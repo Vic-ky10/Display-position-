@@ -1,0 +1,64 @@
+* {
+  margin: 0px;
+  padding: 0px;
+}
+
+section {
+  height: 60vh;
+  border: 2px solid black;
+  margin: 10px;
+  border-radius: 6px;
+  padding: 20px;
+}
+
+header {
+  background-color: aqua;
+  padding: 2rem;
+  text-align: center;
+}
+footer {
+  position: fixed;
+  text-align: center;
+  bottom: 0;
+  font-size: 1.5rem;
+  text-decoration: none;
+  background-color: black;
+  width: 100%;
+  padding: 1.5rem;
+
+}
+footer a {
+  text-decoration: none;
+
+}
+footer a:focus {
+     text-decoration: underline;
+     color: white;
+     font-size: 30px;
+}
+header {
+ 
+  top: 0;
+}
+.red {
+  background-color: red;
+ 
+}
+.blue {
+  background-color: blue;
+
+  top: 50px;
+}
+.green {
+  background-color: green;
+}
+
+button {
+  background-color: aqua;
+  font-size: 2rem;
+  padding: 10px 20px;
+  border-radius: 5px;
+  position: fixed ;
+  top: 30%;
+  left: 5%;
+}
